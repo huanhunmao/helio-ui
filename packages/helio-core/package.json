@@ -1,0 +1,12 @@
+{
+  "name": "@helio/core",
+  "version": "0.1.0",
+  "type": "module",
+  "module": "src/index.ts",
+  "types": "src/index.ts",
+  "private": false,
+  "license": "MIT",
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  }
+}

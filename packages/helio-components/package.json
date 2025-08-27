@@ -1,0 +1,27 @@
+{
+  "name": "@helio/components",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/helio-components.umd.cjs",
+  "module": "dist/helio-components.es.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "vite": "^5.3.0",
+    "typescript": "^5.4.0",
+    "vue": "^3.4.0",
+    "@vitejs/plugin-vue": "^5.0.4",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38"
+  },
+  "license": "MIT"
+}

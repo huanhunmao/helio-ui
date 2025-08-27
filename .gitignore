@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+pnpm-lock.yaml
+npm-debug.log*
+.idea
+.vscode
+coverage
+playwright-report
+.temp

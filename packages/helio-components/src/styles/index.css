@@ -1,0 +1,10 @@
+@import '../../../packages/helio-core/src/theme.css';
+
+.hl-reset {
+  font-size: var(--hl-font-size-md);
+  color: var(--hl-color-text);
+}
+.hl-shadow { box-shadow: var(--hl-shadow-sm); }
+.hl-rounded { border-radius: var(--hl-radius-md); }
+.hl-border { border: 1px solid var(--hl-color-border); }
+.hl-focus:focus-visible { outline: 2px solid var(--hl-color-primary); outline-offset: 2px; }
